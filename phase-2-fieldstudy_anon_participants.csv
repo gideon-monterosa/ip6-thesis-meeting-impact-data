@@ -1,0 +1,4 @@
+participant_id,work_start,work_end,working_days,registration_date,observation_start,observation_end,observation_work_days,n_events_total,n_feedbacks_submitted,n_daily_feedbacks,compliance_meetings_pct,compliance_daily_pct
+P1,08:00:00,16:30:00,"FRIDAY,MONDAY,THURSDAY,TUESDAY,WEDNESDAY",2026-03-02,2026-03-02,2026-03-13,10,42,39,9,92.9,90.0
+P2,09:00:00,17:00:00,"FRIDAY,MONDAY,THURSDAY,TUESDAY,WEDNESDAY",2026-03-02,2026-03-02,2026-03-13,10,20,19,9,95.0,90.0
+P3,08:00:00,18:00:00,"THURSDAY,TUESDAY,WEDNESDAY",2026-03-03,2026-03-02,2026-03-13,6,15,15,5,100.0,83.3
